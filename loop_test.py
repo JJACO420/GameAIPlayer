@@ -220,7 +220,7 @@ def call_agent(img_b64: str, profile: dict, history_deque, step: int) -> dict:
     print("  [DEBUG] Sending frame + history to model...")
     try:
         response = client.chat.completions.create(
-            model="gpt-4.1-mini",
+            model="gpt-4o-mini",
             timeout=8,
             messages=[
                 {
